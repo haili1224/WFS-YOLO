@@ -1,0 +1,14 @@
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.2.29
+ultralytics-thop==2.2.5
+numpy==2.2.6
+timm==1.0.31
+einops==0.8.2
+pycocotools==2.0.10
+opencv-python>=4.12,<6
+pillow>=10
+pyyaml>=6
+ninja
+setuptools<81
+wheel

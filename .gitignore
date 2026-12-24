@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.cache
+.venv/
+build/
+dist/
+runs/
+datasets/
+outputs/
+.ruff_cache/
